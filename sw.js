@@ -1,5 +1,5 @@
 // φ Mangler offline cache — bump VERSION whenever you upload new files
-const VERSION = 'phi-mangler-v2-lyre';
+const VERSION = 'phi-mangler-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
